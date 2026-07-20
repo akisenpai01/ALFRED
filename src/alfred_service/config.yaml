@@ -1,0 +1,6 @@
+service_name: AlfredAssistant
+auto_update: true
+model_path: D:/alfred/models/current_model.onnx
+update_path: D:/AlfredData/updates
+log_path: D:/AlfredData/logs
+watchdog_interval_seconds: 3600

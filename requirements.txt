@@ -1,0 +1,11 @@
+# requirements.txt
+
+tflite-runtime==2.5.0
+sounddevice==0.4.6
+vosk==0.3.45
+transformers==4.41.2
+torch==2.3.0
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+pywinauto==0.6.8
+pywin32==306

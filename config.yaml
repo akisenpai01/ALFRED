@@ -1,0 +1,18 @@
+# config.yaml
+# Basic configuration for Alfred AI service
+# Adjust paths and parameters as needed.
+
+# Update manager configuration – replace with your actual update endpoint.
+update_url: "https://example.com/alfred_update.json"
+
+# Perception thresholds (example values)
+perception:
+  wake_word_threshold: 0.6
+  emotion_confidence: 0.5
+  gesture_confidence: 0.6
+
+# Service settings
+service:
+  name: "AlfredAssistant"
+  run_as: "LocalSystem"
+  log_level: "INFO"
